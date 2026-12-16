@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://windowdrop-backend.onrender.com/api/:path*"
+      "destination": "https://backend-three-cyan-45.vercel.app/api/:path*"
     },
     {
       "source": "/(.*)",

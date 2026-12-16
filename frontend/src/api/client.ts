@@ -174,7 +174,7 @@ function getApiBaseUrl(): string {
   }
   // When running in production on Vercel or any non-localhost domain
   if (typeof window !== 'undefined' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
-    return 'https://windowdrop-backend.onrender.com/api/v1';
+    return 'https://backend-three-cyan-45.vercel.app/api/v1';
   }
   return '/api/v1';
 }

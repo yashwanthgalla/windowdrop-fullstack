@@ -52,7 +52,7 @@ export const SupportPage: React.FC = () => {
       typeof window !== 'undefined' &&
       (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
         ? '/healthz'
-        : 'https://windowdrop-backend.onrender.com/healthz';
+        : 'https://backend-three-cyan-45.vercel.app/healthz';
     try {
       const res = await fetch(healthUrl, {
         method: 'GET',
